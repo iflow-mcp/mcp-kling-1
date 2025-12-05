@@ -1,5 +1,5 @@
 {
-  "name": "mcp-kling",
+  "name": "@iflow-mcp/mcp-kling",
   "version": "5.2.0",
   "description": "🎬 The FIRST MCP server for Kling AI video generation! Generate, extend, lip-sync AI videos, virtual try-on, and manage your account directly from Claude.",
   "main": "dist/index.js",
